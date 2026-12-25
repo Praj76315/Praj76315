@@ -55,13 +55,17 @@ My expertise includes backend development, REST API design, database optimizatio
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Praj76315&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Praj76315\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Praj76315&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Praj76315\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
-\</p>
+### GitHub Overview
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Praj76315&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Praj76315\&theme=tokyonight\&hide_border=true)" width="70%" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Praj76315&show_icons=true&theme=tokyonight&hide_border=true)
+
+### Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Praj76315&layout=compact&theme=tokyonight&hide_border=true)
+
+### Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Praj76315&theme=tokyonight&hide_border=true)img src="[https://streak-stats.demolab.com?user=Praj76315&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Praj76315\&theme=tokyonight\&hide_border=true)" width="70%" />
 \</p>
 
 ---

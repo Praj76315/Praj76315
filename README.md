@@ -1,67 +1,92 @@
-## Hi there 👋
+# Hi, I'm Prince Kumar Tiwari 👋
 
-<!--
-**Praj76315/Praj76315** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Lead Software Engineer | Backend Developer | Distributed Systems | AI Engineering
 
-Here are some ideas to get you started:
+I'm a Software Engineer with **6+ years of experience** designing, developing, and optimizing scalable enterprise applications and backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborat# Hi, I'm Prince Kumar Tiwari 👋
+My expertise includes backend development, REST API design, database optimization, asynchronous processing, and distributed systems. I also enjoy exploring emerging technologies and building practical AI-powered applications.
 
-### Lead Software Engineer | Backend Developer | AI Engineering Enthusiast
+- 🔭 Currently working on scalable backend systems and enterprise applications.
+- 🌱 Exploring Python, FastAPI, Generative AI, LLMs, and RAG.
+- 👨‍💻 Experienced in building high-performance APIs and asynchronous processing pipelines.
+- 👥 Leading a team of 5 engineers.
+- 🎯 Interested in Backend Engineering, System Design, and AI-powered applications.
 
-I'm a Software Engineer with **6+ years of experience** building scalable backend systems, REST APIs, distributed applications and enterprise software solutions.
+---
 
-I enjoy solving complex engineering problems, optimizing application performance and designing reliable systems.
+## 🛠️ Technical Skills
 
-### 🚀 Technical Skills
+**Languages**
+- PHP, JavaScript, TypeScript, Python
 
 **Backend Development**
-- PHP (7.4 / 8.3), CodeIgniter 3
-- Node.js, Express.js
-- Python
+- Node.js, Express.js, CodeIgniter 3
+- REST APIs, Backend Architecture
+- Object-Oriented Programming
 
 **Frontend Development**
-- Angular, TypeScript, JavaScript
+- Angular, HTML, CSS
 
 **Databases**
 - MySQL, MariaDB, MongoDB, ClickHouse
 
 **Messaging & Search**
-- RabbitMQ
-- Elasticsearch, Kibana
+- RabbitMQ, Elasticsearch, Kibana
 
-**DevOps & Tools**
-- Docker, Linux, Git, Jenkins
-- REST APIs, System Design
+**DevOps & Infrastructure**
+- Docker, Linux, Jenkins, Git
 
-### 💼 Engineering Highlights
+**Currently Exploring**
+- Python, FastAPI
+- Generative AI and LLMs
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and AI Backend Systems
 
-- Improved API response time from approximately 20 seconds to 9 seconds through performance optimization.
-- Built RabbitMQ-based processing pipelines handling 500K+ records.
-- Leading a team of 5 engineers.
-- Experienced in enterprise application development and backend architecture.
+---
 
-### 🌱 Currently Learning
+## 💼 Engineering Highlights
 
-- Python for Backend Engineering
-- FastAPI
-- Generative AI and LLM applications
-- RAG (Retrieval-Augmented Generation)
-- AI-powered backend systems
+- ⚡ Improved API response time from approximately **20 seconds to 9 seconds** through performance optimization.
+- 🚀 Built RabbitMQ-based processing pipelines handling **500K+ records**.
+- 🏗️ Experienced in designing and developing scalable REST APIs and enterprise applications.
+- 👥 Leading a team of 5 engineers while contributing to technical design and development.
+- 📊 Hands-on experience with Elasticsearch, Kibana, and ClickHouse for data processing and analytics.
 
-### 📌 Featured Projects
+---
 
-Coming soon — building and documenting practical backend and AI engineering projects.
+## 🚀 Featured Projects
 
-### 🤝 Let's Connect
+| Project | Description | Technologies |
+|---|---|---|
+| Employee Management System | Employee management and CRUD operations | Python |
+| Backend API Projects | Scalable REST API development | Node.js, Express |
+| Distributed Processing | Asynchronous message processing | RabbitMQ |
+| AI Applications | Exploring LLM-powered applications | Python, FastAPI, LLMs |
 
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/prince-kumar-tiwari-587474155/)
-- Website: [My Portfolio](https://www.princekumartiwari.online/)e on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*More projects and detailed documentation coming soon.*
+
+---
+
+## 📚 Current Learning Journey
+
+I'm expanding my backend engineering expertise towards AI engineering.
+
+My current focus:
+
+- Python fundamentals and advanced programming
+- FastAPI and backend application development
+- LLM integration and prompt engineering
+- Vector databases and RAG pipelines
+- Building production-ready AI applications
+
+---
+
+## 🤝 Let's Connect
+
+- 💼 LinkedIn: [Prince Kumar Tiwari](https://www.linkedin.com/in/prince-kumar-tiwari-587474155/)
+- 🌐 Portfolio: [princekumartiwari.online](https://www.princekumartiwari.online/)
+- 💻 GitHub: [@Praj76315](https://github.com/Praj76315)
+
+---
+
+⭐ *Always learning, building, and solving engineering problems.*

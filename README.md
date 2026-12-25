@@ -65,8 +65,7 @@ My expertise includes backend development, REST API design, database optimizatio
 
 ### Contribution Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Praj76315&theme=tokyonight&hide_border=true)img src="[https://streak-stats.demolab.com?user=Praj76315&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Praj76315\&theme=tokyonight\&hide_border=true)" width="70%" />
-\</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=Praj76315&theme=tokyonight&hide_border=true)
 
 ---
 
